@@ -1,0 +1,12 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "google-search-by-ace",
+      "displayName": "Google Search by Ace Data Cloud",
+      "version": "0.1.0",
+      "description": "Search Google for web results with source URLs and snippets.",
+      "source": "https://github.com/AceDataCloud/GoogleSearchKimiCode/tree/feat/native-google-search-plugin-20261130"
+    }
+  ]
+}
